@@ -1,0 +1,5 @@
+package ait.com.rest;
+
+public class MyRestController {
+
+}
